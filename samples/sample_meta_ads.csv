@@ -1,0 +1,13 @@
+Date,Campaign Name,Ad Set Name,Ad Name,Impressions,Clicks (all),Spend (THB),Conversions
+2026-11-01,Launch เซรั่มหน้าใส,Test A - Pain Hook,Pain Hook v1,45000,820,8200,24
+2026-11-01,Launch เซรั่มหน้าใส,Test B - Social Proof,Social Proof v1,52000,1240,9600,41
+2026-11-03,Launch เซรั่มหน้าใส,Test C - Story,Story v1,30000,210,5400,6
+2026-11-05,Launch เซรั่มหน้าใส,Test D - Urgency,Urgency 50% v1,28000,500,6100,15
+2026-11-01,Remarketing - 7 วัน,Cart Abandon,Cart Abandon v1,9000,310,2700,19
+2026-11-01,Remarketing - 7 วัน,Viewed Video,Viewed Video v1,12000,120,2400,2
+2026-11-02,UGC - Broad,UGC 1,UGC Review 1,60000,1500,10800,30
+2026-11-02,UGC - Broad,UGC 2,UGC Review 2,55000,640,8800,9
+2026-11-04,UGC - Broad,Meme,Meme Hook,70000,980,7700,12
+2026-11-04,UGC - Broad,Education,Educational,40000,260,4800,7
+2026-11-06,UGC - Broad,Before After,Before After,35000,720,5600,21
+2026-11-06,UGC - Broad,Broad,Broad Test,90000,450,9000,5
